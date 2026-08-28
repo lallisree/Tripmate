@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Book Your Trip</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<nav>
+
+    <div class="logo">
+        TRAVEL-TIME
+    </div>
+
+    <ul>
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="destinations.html">Destinations</a></li>
+
+        <li><a href="trip-planner.html">Trip Planner</a></li>
+
+        <li><a href="budget.html">Budget</a></li>
+
+        <li><a href="my-trips.html">My Trips</a></li>
+
+        <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+
+</nav>
+
+
+<section class="section">
+
+    <div class="section-title">
+
+        <h2>🧳 Book Your Trip</h2>
+
+        <p>
+            Enter your booking details
+        </p>
+
+    </div>
+
+
+    <div class="form-box">
+
+
+        <label>
+            Full Name
+        </label>
+
+        <input
+            type="text"
+            id="bookingName"
+            placeholder="Enter your name"
+        >
+
+
+        <label>
+            Email
+        </label>
+
+        <input
+            type="email"
+            id="bookingEmail"
+            placeholder="Enter your email"
+        >
+
+
+        <label>
+            Phone Number
+        </label>
+
+        <input
+            type="tel"
+            id="bookingPhone"
+            placeholder="Enter phone number"
+        >
+
+
+        <label>
+            Destination
+        </label>
+
+        <select id="bookingDestination">
+
+            <option>Ooty</option>
+
+            <option>Munnar</option>
+
+            <option>Manali</option>
+
+            <option>Kodaikanal</option>
+
+            <option>Coorg</option>
+
+            <option>Wayanad</option>
+
+        </select>
+
+
+        <label>
+            Travel Date
+        </label>
+
+        <input
+            type="date"
+            id="travelDate"
+        >
+
+
+        <button onclick="bookTrip()">
+            Confirm Booking
+        </button>
+
+
+    </div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
