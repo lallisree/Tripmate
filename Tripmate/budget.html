@@ -2,147 +2,121 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Trip Budget</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Budget | Tripmate</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
+    <nav>
+        <a href="index.html" class="logo">
+            <i data-lucide="compass"></i>
+            TRIPMATE <span>Travel-Time</span>
+        </a>
 
-<nav>
+        <button type="button" class="menu-toggle" aria-label="Toggle menu"><i data-lucide="menu"></i></button>
 
-    <div class="logo">
-        TRAVEL-TIME
-    </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="trip-planner.html">Trip Planner</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="my-trips.html">My Trips</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
 
-    <ul>
-
-        <li><a href="index.html">Home</a></li>
-
-        <li><a href="destinations.html">Hill Stations</a></li>
-
-        <li><a href="trip-planner.html">Trip Planner</a></li>
-
-        <li><a href="budget.html">Budget</a></li>
-
-        <li><a href="my-trips.html">My Trips</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-
-    </ul>
-
-</nav>
-
-
-<section class="section">
-
-    <div class="section-title">
-
-        <h2>💰 Trip Budget Calculator</h2>
-
-        <p>
-            Calculate your approximate travel cost
-        </p>
-
-    </div>
-
-
-    <div class="form-box">
-
-
-        <label>
-            Number of People
-        </label>
-
-        <input
-            type="number"
-            id="budgetPeople"
-            value="2"
-            min="1"
-        >
-
-
-        <label>
-            Number of Days
-        </label>
-
-        <input
-            type="number"
-            id="budgetDays"
-            value="3"
-            min="1"
-        >
-
-
-        <label>
-            Hotel Cost Per Night
-        </label>
-
-        <input
-            type="number"
-            id="hotel"
-            value="2000"
-        >
-
-
-        <label>
-            Food Cost Per Day / Person
-        </label>
-
-        <input
-            type="number"
-            id="food"
-            value="800"
-        >
-
-
-        <label>
-            Transportation Cost
-        </label>
-
-        <input
-            type="number"
-            id="transport"
-            value="3000"
-        >
-
-
-        <label>
-            Activities Cost
-        </label>
-
-        <input
-            type="number"
-            id="activities"
-            value="1500"
-        >
-
-
-        <button onclick="calculateBudget()">
-            Calculate
-        </button>
-
-
-        <div id="budgetResult"
-             class="result">
-
+        <div class="nav-auth">
+            <a href="login.html" class="register-btn">Login / Register</a>
         </div>
+    </nav>
 
-    </div>
+    <main class="page-wrap">
+        <section class="section">
+            <div class="section-title">
+                <h2>💰 Trip Budget Calculator</h2>
+                <p id="budgetPlanHint">Estimate your complete trip cost across stay, dining, transport, and activities.</p>
+            </div>
 
-</section>
+            <div class="form-box">
+                <div class="form-grid">
+                    <div>
+                        <label for="budgetPeople">Number of Travelers</label>
+                        <input type="number" id="budgetPeople" value="2" min="1">
+                    </div>
+                    <div>
+                        <label for="budgetDays">Number of Days</label>
+                        <input type="number" id="budgetDays" value="3" min="1">
+                    </div>
+                </div>
 
+                <div class="form-grid">
+                    <div>
+                        <label for="hotel">Hotel Cost Per Night / Room (₹)</label>
+                        <input type="number" id="hotel" value="2200" min="0">
+                    </div>
+                    <div>
+                        <label for="food">Food Cost Per Day / Person (₹)</label>
+                        <input type="number" id="food" value="800" min="0">
+                    </div>
+                </div>
 
-<script src="script.js"></script>
+                <div class="form-grid">
+                    <div>
+                        <label for="transport">Total Transportation Cost (₹)</label>
+                        <input type="number" id="transport" value="3000" min="0">
+                    </div>
+                    <div>
+                        <label for="activities">Total Activities & Entry Fees (₹)</label>
+                        <input type="number" id="activities" value="1500" min="0">
+                    </div>
+                </div>
 
+                <button type="button" onclick="calculateBudget()">Calculate Total Cost</button>
+
+                <div id="budgetResult" class="result"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>TRIPMATE • Travel-Time</h3>
+                <p>Explore • Plan • Enjoy. Curated hill station itineraries, transparent budgets, and effortless trip bookings.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="trip-planner.html">Trip Planner</a></li>
+                    <li><a href="itinerary.html">Itinerary</a></li>
+                    <li><a href="budget.html">Budget Calculator</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Account & Support</h4>
+                <ul>
+                    <li><a href="booking.html">Book a Trip</a></li>
+                    <li><a href="my-trips.html">My Trips</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Tripmate (Travel-Time). All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

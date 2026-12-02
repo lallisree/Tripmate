@@ -4,160 +4,224 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Travel-Time | Home</title>
-
+    <title>Tripmate | Travel-Time Agency</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAVBAR -->
-
     <nav>
-
-        <div class="logo">
-            TRAVEL-TIME
-        </div>
-
-        <ul>
-
-            <li>
-                <a href="index.html">Home</a>
-            </li>
-
-            <li>
-                <a href="destinations.html">Hills Station</a>
-            </li>
-
-            <li>
-                <a href="trip-planner.html">Trip Planner</a>
-            </li>
-
-            <li>
-                <a href="destination-details.html">Best Offers</a>
-            </li>
-
-            <li>
-                <a href="destinations.html">Our Sites</a>
-            </li>
-
-            <li>
-                <a href="contact.html">Contact</a>
-            </li>
-
-        </ul>
-
-        <a href="login.html" class="register-btn">
-            Register
+        <a href="index.html" class="logo">
+            <i data-lucide="compass"></i>
+            TRIPMATE <span>Travel-Time</span>
         </a>
 
+        <button type="button" class="menu-toggle" aria-label="Toggle menu"><i data-lucide="menu"></i></button>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="trip-planner.html">Trip Planner</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="my-trips.html">My Trips</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-auth">
+            <a href="login.html" class="register-btn">Login / Register</a>
+        </div>
     </nav>
 
+    <main class="page-wrap">
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <p class="hero-eyebrow"><i data-lucide="sparkles" class="icon-sm"></i> Curated Hill Station Escapes</p>
+                <h1>Tripmate Agency</h1>
+                <h3>Plan custom day-by-day itineraries, estimate trip budgets, and book unforgettable hill station getaways.</h3>
 
-    <!-- HERO SECTION -->
+                <div class="hero-actions">
+                    <a href="trip-planner.html">
+                        <button type="button"><i data-lucide="map" class="icon-sm"></i> Plan Your Trip</button>
+                    </a>
+                    <a href="destinations.html">
+                        <button type="button" class="btn-secondary"><i data-lucide="mountain" class="icon-sm"></i> Explore Destinations</button>
+                    </a>
+                </div>
 
-    <section class="hero">
+                <div class="hero-stats">
+                    <div>
+                        <strong>6+</strong>
+                        <span>Curated Hill Stations</span>
+                    </div>
+                    <div>
+                        <strong>20% OFF</strong>
+                        <span>Seasonal Offers</span>
+                    </div>
+                    <div>
+                        <strong>100%</strong>
+                        <span>Custom Itineraries</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <div class="hero-content">
-
-            <p>Enjoy</p>
-
-            <h1>Tripmate Agency</h1>
-
-            <h3>Get ready to travel</h3>
-
-            <a href="trip-planner.html">
-
-                <button>
-                    Book Your Trip
-                </button>
-
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- INTRODUCTION -->
-
-    <section class="section">
-
-        <div class="section-title">
-
-            <h2>Explore The World With Us</h2>
-
-            <p>
-                Plan your perfect trip with Travel-Time.
-                Choose your destination, budget and travel type.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- QUICK LINKS -->
-
-    <section class="section">
-
-        <div class="cards">
-
-            <div class="card">
-
-                <h2>🏔️</h2>
-
-                <h3>Explore Destinations</h3>
-
-                <p>
-                    Find beautiful hill stations.
-                </p>
-
-                <a href="destinations.html">
-                    <button>Explore</button>
-                </a>
-
+        <!-- HOW IT WORKS -->
+        <section class="section">
+            <div class="section-title">
+                <h2>Explore The Hills With Ease</h2>
+                <p>Everything you need from discovery to confirmed booking in one connected workspace.</p>
             </div>
 
+            <div class="cards">
+                <div class="card feature-card">
+                    <div class="feature-icon"><i data-lucide="mountain-snow" class="icon-lg"></i></div>
+                    <h3>Explore Destinations</h3>
+                    <p>Filter hill stations by travel style, season, and budget with curated highlights.</p>
+                    <a href="destinations.html">
+                        <button type="button">Explore <i data-lucide="arrow-right" class="icon-sm"></i></button>
+                    </a>
+                </div>
 
-            <div class="card">
+                <div class="card feature-card">
+                    <div class="feature-icon"><i data-lucide="route" class="icon-lg"></i></div>
+                    <h3>Build Your Itinerary</h3>
+                    <p>Generate tailored day-by-day travel plans and add your own custom stops.</p>
+                    <a href="trip-planner.html">
+                        <button type="button">Plan Now <i data-lucide="arrow-right" class="icon-sm"></i></button>
+                    </a>
+                </div>
 
-                <h2>🗺️</h2>
+                <div class="card feature-card">
+                    <div class="feature-icon"><i data-lucide="wallet" class="icon-lg"></i></div>
+                    <h3>Calculate Budget</h3>
+                    <p>Estimate stay, food, transport, and activities with live budget-target checks.</p>
+                    <a href="budget.html">
+                        <button type="button">Calculate <i data-lucide="arrow-right" class="icon-sm"></i></button>
+                    </a>
+                </div>
+            </div>
+        </section>
 
-                <h3>Plan Your Trip</h3>
-
-                <p>
-                    Create your own travel plan.
-                </p>
-
-                <a href="trip-planner.html">
-                    <button>Plan Now</button>
-                </a>
-
+        <!-- FEATURED PACKAGES -->
+        <section class="section section-alt">
+            <div class="section-title">
+                <h2>Popular Hill Station Packages</h2>
+                <p>Handpicked escapes starting from ₹5,499 per person.</p>
             </div>
 
+            <div class="cards">
+                <article class="card">
+                    <div class="card-img-wrap">
+                        <img src="https://i.pinimg.com/736x/60/81/60/6081606799c9de22ff6404a2ba37ede1.jpg" alt="Ooty">
+                        <span class="badge-offer">20% OFF</span>
+                        <span class="badge-rating">★ 4.8</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Ooty, Tamil Nadu</h3>
+                        <p>Queen of the Nilgiris — tea estates, Ooty Lake & heritage toy train.</p>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="price-old">₹7,499</span>
+                                <span class="price-now">₹5,999</span>
+                            </div>
+                            <a href="destination-details.html?place=ooty"><button type="button">View Details</button></a>
+                        </div>
+                    </div>
+                </article>
 
-            <div class="card">
+                <article class="card">
+                    <div class="card-img-wrap">
+                        <img src="https://i.pinimg.com/736x/04/95/5a/04955a44d63b56fc05acfd7dc5dd3754.jpg" alt="Munnar">
+                        <span class="badge-offer">BESTSELLER</span>
+                        <span class="badge-rating">★ 4.9</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Munnar, Kerala</h3>
+                        <p>Misty tea valleys, Eravikulam National Park & Top Station views.</p>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="price-old">₹7,999</span>
+                                <span class="price-now">₹6,499</span>
+                            </div>
+                            <a href="destination-details.html?place=munnar"><button type="button">View Details</button></a>
+                        </div>
+                    </div>
+                </article>
 
-                <h2>💰</h2>
-
-                <h3>Calculate Budget</h3>
-
-                <p>
-                    Calculate your complete trip cost.
-                </p>
-
-                <a href="budget.html">
-                    <button>Calculate</button>
-                </a>
-
+                <article class="card">
+                    <div class="card-img-wrap">
+                        <img src="https://i.pinimg.com/736x/77/6a/87/776a87d321f386d5a32709c87e798cb0.jpg" alt="Manali">
+                        <span class="badge-offer">20% OFF</span>
+                        <span class="badge-rating">★ 4.9</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Manali, Himachal</h3>
+                        <p>Snow peaks, Solang Valley paragliding, Atal Tunnel & Old Manali cafes.</p>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="price-old">₹12,499</span>
+                                <span class="price-now">₹9,999</span>
+                            </div>
+                            <a href="destination-details.html?place=manali"><button type="button">View Details</button></a>
+                        </div>
+                    </div>
+                </article>
             </div>
+        </section>
 
+        <!-- SEASONAL OFFER CTA -->
+        <section class="section">
+            <div class="offer-banner">
+                <div>
+                    <h2>🎁 Ready for Your Next Mountain Escape?</h2>
+                    <p>Save up to 20% when you plan and confirm your itinerary with Tripmate today.</p>
+                </div>
+                <a href="booking.html">
+                    <button type="button">Book Your Trip Now →</button>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>TRIPMATE • Travel-Time</h3>
+                <p>Explore • Plan • Enjoy. Curated hill station itineraries, transparent budgets, and effortless trip bookings.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="trip-planner.html">Trip Planner</a></li>
+                    <li><a href="itinerary.html">Itinerary</a></li>
+                    <li><a href="budget.html">Budget Calculator</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Account & Support</h4>
+                <ul>
+                    <li><a href="booking.html">Book a Trip</a></li>
+                    <li><a href="my-trips.html">My Trips</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
         </div>
+        <div class="footer-bottom">
+            © 2026 Tripmate (Travel-Time). All Rights Reserved.
+        </div>
+    </footer>
 
-    </section>
-
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

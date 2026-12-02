@@ -2,130 +2,130 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Destination Details</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destination Details | Tripmate</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
+    <nav>
+        <a href="index.html" class="logo">
+            <i data-lucide="compass"></i>
+            TRIPMATE <span>Travel-Time</span>
+        </a>
 
-<nav>
+        <button type="button" class="menu-toggle" aria-label="Toggle menu"><i data-lucide="menu"></i></button>
 
-    <div class="logo">
-        TRAVEL-TIME
-    </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="trip-planner.html">Trip Planner</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="my-trips.html">My Trips</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
 
-    <ul>
-
-        <li><a href="index.html">Home</a></li>
-
-        <li><a href="destinations.html">Hill Stations</a></li>
-
-        <li><a href="trip-planner.html">Trip Planner</a></li>
-
-        <li><a href="destination-details.html">Best Offers</a></li>
-
-        <li><a href="destinations.html">Our Sites</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-
-    </ul>
-
-    <a href="login.html" class="register-btn">
-        Register
-    </a>
-
-</nav>
-
-
-<section class="section">
-
-    <div class="section-title">
-
-        <h2 id="placeName">
-            Ooty
-        </h2>
-
-        <p>
-            Explore your destination
-        </p>
-
-    </div>
-
-
-    <div class="details-box">
-
-        <img id="placeImage"
-             src="https://i.pinimg.com/736x/60/81/60/6081606799c9de22ff6404a2ba37ede1.jpg">
-
-
-        <div class="details-content">
-
-            <h2>🌄 About Ooty</h2>
-
-            <p>
-                Ooty is a beautiful hill station in Tamil Nadu.
-                It is famous for its tea gardens, mountains,
-                lakes and pleasant climate.
-            </p>
-
-            <br>
-
-            <h3>📍 Location</h3>
-
-            <p>
-                Nilgiri Hills, Tamil Nadu
-            </p>
-
-            <br>
-
-            <h3>🌤️ Best Time To Visit</h3>
-
-            <p>
-                October - June
-            </p>
-
-            <br>
-
-            <h3>⭐ Popular Places</h3>
-
-            <p>
-                Ooty Lake
-                <br>
-                Botanical Garden
-                <br>
-                Doddabetta Peak
-                <br>
-                Tea Gardens
-            </p>
-
-            <br>
-
-            <a href="trip-planner.html">
-
-                <button>
-                    Plan This Trip
-                </button>
-
-            </a>
-
+        <div class="nav-auth">
+            <a href="login.html" class="register-btn">Login / Register</a>
         </div>
+    </nav>
 
-    </div>
+    <main class="page-wrap">
+        <section class="section" id="destinationDetailsRoot">
+            <div class="section-title">
+                <h2 id="placeName">Loading Destination...</h2>
+                <p id="placeSubtitle">Explore your destination</p>
+            </div>
 
-</section>
+            <div class="details-box">
+                <img id="placeImage" src="" alt="Destination">
 
+                <div class="details-content">
+                    <h2>🌄 Overview</h2>
+                    <p id="placeAbout"></p>
 
-<script src="script.js"></script>
+                    <div class="details-meta-grid">
+                        <div>
+                            <small>📍 Location</small>
+                            <strong id="placeLocation"></strong>
+                        </div>
+                        <div>
+                            <small>🌤️ Best Time To Visit</small>
+                            <strong id="placeBestTime"></strong>
+                        </div>
+                        <div>
+                            <small>⏱️ Recommended Stay</small>
+                            <strong id="placeDuration"></strong>
+                        </div>
+                        <div>
+                            <small>💳 Package Price</small>
+                            <span id="placePrice"></span>
+                        </div>
+                    </div>
 
+                    <h3>⭐ Top Highlights</h3>
+                    <ul id="placeHighlights" class="highlights-list"></ul>
+
+                    <div class="details-actions">
+                        <a id="planTripLink" href="trip-planner.html">
+                            <button type="button">Plan This Trip</button>
+                        </a>
+                        <a id="bookTripLink" href="booking.html">
+                            <button type="button" class="btn-secondary">Book Direct</button>
+                        </a>
+                        <a href="destinations.html">
+                            <button type="button" class="btn-outline">All Destinations</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="other-dest-wrap">
+                <h3>Switch Destination</h3>
+                <div id="otherDestinations" class="other-dest-chips"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>TRIPMATE • Travel-Time</h3>
+                <p>Explore • Plan • Enjoy. Curated hill station itineraries, transparent budgets, and effortless trip bookings.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="trip-planner.html">Trip Planner</a></li>
+                    <li><a href="itinerary.html">Itinerary</a></li>
+                    <li><a href="budget.html">Budget Calculator</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Account & Support</h4>
+                <ul>
+                    <li><a href="booking.html">Book a Trip</a></li>
+                    <li><a href="my-trips.html">My Trips</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Tripmate (Travel-Time). All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

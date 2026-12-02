@@ -2,77 +2,91 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>My Trips | Travel-Time</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Trips | Tripmate</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
+    <nav>
+        <a href="index.html" class="logo">
+            <i data-lucide="compass"></i>
+            TRIPMATE <span>Travel-Time</span>
+        </a>
 
-<nav>
+        <button type="button" class="menu-toggle" aria-label="Toggle menu"><i data-lucide="menu"></i></button>
 
-    <div class="logo">
-        TRAVEL-TIME
-    </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="trip-planner.html">Trip Planner</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="my-trips.html">My Trips</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
 
-    <ul>
+        <div class="nav-auth">
+            <a href="login.html" class="register-btn">Login / Register</a>
+        </div>
+    </nav>
 
-        <li><a href="index.html">Home</a></li>
+    <main class="page-wrap">
+        <section class="section">
+            <div class="section-title">
+                <h2>🧳 My Trips</h2>
+                <p>Manage your planned itinerary and confirmed bookings.</p>
+            </div>
 
-        <li><a href="destinations.html">Destinations</a></li>
+            <div id="draftPlanSection"></div>
 
-        <li><a href="trip-planner.html">Trip Planner</a></li>
+            <div id="myTrips">
+                <!-- JavaScript renders booked trips here -->
+            </div>
+        </section>
+    </main>
 
-        <li><a href="budget.html">Budget</a></li>
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>TRIPMATE • Travel-Time</h3>
+                <p>Explore • Plan • Enjoy. Curated hill station itineraries, transparent budgets, and effortless trip bookings.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="trip-planner.html">Trip Planner</a></li>
+                    <li><a href="itinerary.html">Itinerary</a></li>
+                    <li><a href="budget.html">Budget Calculator</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Account & Support</h4>
+                <ul>
+                    <li><a href="booking.html">Book a Trip</a></li>
+                    <li><a href="my-trips.html">My Trips</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Tripmate (Travel-Time). All Rights Reserved.
+        </div>
+    </footer>
 
-        <li><a href="my-trips.html">My Trips</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-
-    </ul>
-
-</nav>
-
-
-<section class="section">
-
-    <div class="section-title">
-
-        <h2>🧳 My Trips</h2>
-
-        <p>
-            Your planned and booked trips
-        </p>
-
-    </div>
-
-
-    <div id="myTrips">
-
-        <!-- JavaScript displays trips here -->
-
-    </div>
-
-
-</section>
-
-
-<script src="script.js"></script>
-
-<script>
-
-    displayMyTrips();
-
-</script>
-
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        displayMyTrips();
+    </script>
 </body>
 
 </html>

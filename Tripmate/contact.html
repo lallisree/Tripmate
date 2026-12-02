@@ -2,120 +2,107 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Contact | Travel-Time</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Tripmate</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
+    <nav>
+        <a href="index.html" class="logo">
+            <i data-lucide="compass"></i>
+            TRIPMATE <span>Travel-Time</span>
+        </a>
 
-<nav>
+        <button type="button" class="menu-toggle" aria-label="Toggle menu"><i data-lucide="menu"></i></button>
 
-    <div class="logo">
-        TRAVEL-TIME
-    </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="trip-planner.html">Trip Planner</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="my-trips.html">My Trips</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
 
-    <ul>
-
-        <li><a href="index.html">Home</a></li>
-
-        <li><a href="destinations.html">Destinations</a></li>
-
-        <li><a href="trip-planner.html">Trip Planner</a></li>
-
-        <li><a href="budget.html">Budget</a></li>
-
-        <li><a href="my-trips.html">My Trips</a></li>
-
-    </ul>
-
-</nav>
-
-
-<section class="section">
-
-    <div class="section-title">
-
-        <h2>📞 Contact Us</h2>
-
-        <p>
-            We are ready to help you
-        </p>
-
-    </div>
-
-
-    <div class="contact-container">
-
-
-        <div class="contact-info">
-
-            <h2>Get In Touch</h2>
-
-            <p>📍 Chennai, Tamil Nadu</p>
-
-            <p>📞 +91 9876543210</p>
-
-            <p>📧 traveltime@gmail.com</p>
-
-            <p>🕐 Monday - Saturday</p>
-
+        <div class="nav-auth">
+            <a href="login.html" class="register-btn">Login / Register</a>
         </div>
+    </nav>
 
+    <main class="page-wrap">
+        <section class="section">
+            <div class="section-title">
+                <h2>📞 Contact Us</h2>
+                <p>Questions about group packages, custom itineraries, or existing bookings? Reach out anytime.</p>
+            </div>
 
-        <div class="form-box">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>📍 Chennai, Tamil Nadu, India</p>
+                    <p>📞 +91 9876543210</p>
+                    <p>📧 traveltime@gmail.com</p>
+                    <p>🕐 Monday – Saturday, 9:00 AM – 7:00 PM</p>
+                </div>
 
-            <input
-                type="text"
-                placeholder="Your Name"
-            >
+                <div class="form-box" style="margin:0; max-width:none;">
+                    <label for="contactName">Your Name</label>
+                    <input type="text" id="contactName" placeholder="Enter your name">
 
-            <input
-                type="email"
-                placeholder="Your Email"
-            >
+                    <label for="contactEmail">Your Email</label>
+                    <input type="email" id="contactEmail" placeholder="you@example.com">
 
-            <textarea
-                placeholder="Your Message">
-            </textarea>
+                    <label for="contactMessage">Your Message</label>
+                    <textarea id="contactMessage" placeholder="Tell us about your travel dates, group size, or question..."></textarea>
 
-            <button onclick="sendMessage()">
-                Send Message
-            </button>
+                    <button type="button" onclick="sendMessage()">Send Message</button>
 
+                    <div id="contactStatus"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>TRIPMATE • Travel-Time</h3>
+                <p>Explore • Plan • Enjoy. Curated hill station itineraries, transparent budgets, and effortless trip bookings.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="trip-planner.html">Trip Planner</a></li>
+                    <li><a href="itinerary.html">Itinerary</a></li>
+                    <li><a href="budget.html">Budget Calculator</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Account & Support</h4>
+                <ul>
+                    <li><a href="booking.html">Book a Trip</a></li>
+                    <li><a href="my-trips.html">My Trips</a></li>
+                    <li><a href="login.html">Login / Register</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
         </div>
+        <div class="footer-bottom">
+            © 2026 Tripmate (Travel-Time). All Rights Reserved.
+        </div>
+    </footer>
 
-
-    </div>
-
-</section>
-
-
-<footer>
-
-    <h3>TRAVEL-TIME</h3>
-
-    <p>
-        Explore • Travel • Enjoy
-    </p>
-
-    <p>
-        © 2026 Travel-Time. All Rights Reserved.
-    </p>
-
-</footer>
-
-
-<script src="script.js"></script>
-
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
